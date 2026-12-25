@@ -152,3 +152,10 @@ test('lives do not share too many word trigrams', () => {
     assert.ok(j < 0.35, `${lives[idx[a]].name} / ${lives[idx[b]].name}: ${j.toFixed(2)}`);
   }
 });
+
+
+// PXAX_NIGHT_SELFTEST: временная контрольная ошибка для проверки ночной автоматизации OpenCode.
+// Для исправления достаточно удалить этот тестовый блок — код приложения (content.js и др.) исправен.
+test('PXAX_NIGHT_SELFTEST synthetic check for nightly automation', () => {
+  assert.fail('PXAX_NIGHT_SELFTEST: intentional synthetic failure injected 2026-12-25');
+});
